@@ -29,4 +29,5 @@ This project demonstrates how Machine Learning can be integrated with a web inte
 
 ⚙️ Run Project
 pip install -r requirements.txt
+
 streamlit run app.py
